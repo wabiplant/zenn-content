@@ -3,7 +3,7 @@ title: "Unity Humanoidで体が動かない ― 犯人は .meta の limit の mo
 emoji: "📝"
 type: "tech"
 topics: ["Unity", "Humanoid", "アニメーション", "ゲーム開発"]
-published: false
+published: true
 ---
 アニメーションは再生されているのに、キャラクターの体がほとんど動かない。前に進み、手足の先はそれらしく動くのに、腰のひねりも体の傾きも消えていて、マネキンが滑っているように見える。侍100人斬りライトのキャラクターで実際に起きた症状です。
 
